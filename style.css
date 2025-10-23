@@ -402,7 +402,6 @@ nav ul li a:hover{
 }
 
 .imagens-adestramento img{
-    width: 20%;
     height: 120px;
     padding: 0px;
     margin: 0 2px;
@@ -434,4 +433,15 @@ font-weight: 750;
 .accordion-item button:hover{
 background-color: #797979;
 color: #fff;
+}
+
+.texto-hotel, .fotos{
+    width: 80%;
+    height: auto;
+    margin: 40px auto;
+}
+
+.fotos img{
+    width: 23%;
+    
 }
